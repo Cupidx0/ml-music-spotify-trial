@@ -1,0 +1,42 @@
+# Personal Spotify data (listening history, IP addresses, etc.)
+Spotify Extended Streaming History/
+spotify_clean_*.csv
+
+# Secrets
+.env
+.env.*
+!.env.example
+.cache
+.cache-*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
